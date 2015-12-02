@@ -21,4 +21,4 @@ Demo project was tested and proved to work on following platforms:
 
 ### Additional notes
 
-Check the demo level! ;)
+Check the [screenshots gallery](https://github.com/ufna/VaOceanMobile/wiki/Media-Gallery) and **demo level**! ;)
