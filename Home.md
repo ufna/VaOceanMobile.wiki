@@ -1,6 +1,6 @@
 Welcome to the VaOceanMobile wiki!
 
-* Lastest release: **[1.0-r1](https://github.com/ufna/VaOceanMobile/releases/tag/1.0-r1)** (28 November 2015)
+* Lastest release: **[v1.0-r1](https://github.com/ufna/VaOceanMobile/releases/tag/v1.0-r1)** (28 November 2015)
 * Supported engine versions: **UE 4.9-4.10** (older version are not tested)
 
 ### Installation notes
